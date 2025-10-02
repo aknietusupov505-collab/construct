@@ -1,0 +1,45 @@
+/* подключение шрифтов */
+@font-face {
+    font-family: 'Open Sans Condensed';
+    src: url('OpenSansCondensed-ExtraBold.eot');
+    src: url('OpenSansCondensed-ExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('OpenSansCondensed-ExtraBold.woff2') format('woff2'),
+        url('OpenSansCondensed-ExtraBold.woff') format('woff'),
+        url('OpenSansCondensed-ExtraBold.ttf') format('truetype');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Open Sans Condensed';
+    src: url('OpenSansCondensed-Regular.eot');
+    src: url('OpenSansCondensed-Regular.eot?#iefix') format('embedded-opentype'),
+        url('OpenSansCondensed-Regular.woff2') format('woff2'),
+        url('OpenSansCondensed-Regular.woff') format('woff'),
+        url('OpenSansCondensed-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Open Sans SemiCondensed';
+    src: url('OpenSansSemiCondensed-SemiBold.eot');
+    src: url('OpenSansSemiCondensed-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('OpenSansSemiCondensed-SemiBold.woff2') format('woff2'),
+        url('OpenSansSemiCondensed-SemiBold.woff') format('woff'),
+        url('OpenSansSemiCondensed-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Bebas Neue';
+    src: url('BebasNeue-Regular.eot');
+    src: url('BebasNeue-Regular.eot?#iefix') format('embedded-opentype'),
+        url('BebasNeue-Regular.woff2') format('woff2'),
+        url('BebasNeue-Regular.woff') format('woff'),
+        url('BebasNeue-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
